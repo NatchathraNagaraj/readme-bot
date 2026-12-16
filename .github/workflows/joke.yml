@@ -13,6 +13,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - name: Fetch joke
         run: |
-          curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain"
+          curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain" > joke.txt
+          cat joke.txt
+
+      - name: Update README
+        run: |
+          python3 - <<'EOF'
+          import re
+          joke = open("joke.txt").read().strip()
+          readme = open("README.md").read()
+          new = re.sub(
+              r"(<!-- JOKE:START -->).*?(<!-- JOKE:END -->)",
+              lambda m: f"{m.group(1)}\n{joke}\n{m.group(2)}",
+              readme,
+              flags=re.DOTALL,
+          )
+          open("README.md", "w").write(new)
+          EOF
+          cat README.md
