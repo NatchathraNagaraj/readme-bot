@@ -6,25 +6,34 @@ on:
     - cron: "17 6 * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  joke:
+  fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    outputs:
+      joke: ${{ steps.get.outputs.joke }}
+    steps:
+      - id: get
+        run: |
+          JOKE=$(curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain")
+          echo "joke=$JOKE" >> "$GITHUB_OUTPUT"
+
+  update-readme:
+    needs: fetch
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
-      - name: Fetch joke
-        run: |
-          curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain" > joke.txt
-          cat joke.txt
-
       - name: Update README
+        env:
+          JOKE: ${{ needs.fetch.outputs.joke }}
         run: |
           python3 - <<'EOF'
-          import re
-          joke = open("joke.txt").read().strip()
+          import os, re
+          joke = os.environ["JOKE"].strip()
           readme = open("README.md").read()
           new = re.sub(
               r"(<!-- JOKE:START -->).*?(<!-- JOKE:END -->)",
@@ -34,7 +43,6 @@ jobs:
           )
           open("README.md", "w").write(new)
           EOF
-          cat README.md
 
       - name: Commit and push
         run: |
