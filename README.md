@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-I used to be addicted to the hokey pokey, but I turned myself around.
+A woman is on trial for beating her husband to death with his guitar collection. Judge says, ‘First offender?’ She says, ‘No, first a Gibson! Then a Fender!’
 <!-- JOKE:END -->
