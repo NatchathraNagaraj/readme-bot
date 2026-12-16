@@ -14,4 +14,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Fetch joke
-        run: curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain"
+        run: |
+          curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain"
