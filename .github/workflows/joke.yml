@@ -1,1 +1,17 @@
+name: Joke Bot
 
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * *"
+
+permissions:
+  contents: read
+
+jobs:
+  joke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch joke
+        run: curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain"
