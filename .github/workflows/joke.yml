@@ -51,3 +51,19 @@ jobs:
           git add README.md
           git diff --cached --quiet || git commit -m "chore: update joke of the day"
           git push
+  notify:
+    needs: [fetch, update-readme]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Report result
+        env:
+          FETCH: ${{ needs.fetch.result }}
+          UPDATE: ${{ needs.update-readme.result }}
+        run: |
+          echo "fetch: $FETCH"
+          echo "update-readme: $UPDATE"
+          if [ "$FETCH" != "success" ] || [ "$UPDATE" != "success" ]; then
+            echo "::error::Joke bot failed"
+            exit 1
+          fi
