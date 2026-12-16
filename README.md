@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-A woman is on trial for beating her husband to death with his guitar collection. Judge says, ‘First offender?’ She says, ‘No, first a Gibson! Then a Fender!’
+What animal is always at a game of cricket? A bat.
 <!-- JOKE:END -->
