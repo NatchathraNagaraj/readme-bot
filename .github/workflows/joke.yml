@@ -16,7 +16,7 @@ jobs:
     steps:
       - id: get
         run: |
-          JOKE=$(curl -s https://icanhazdadjoke.com/ -H "Accept: text/plain")
+          JOKE=$(curl -s https://icanhazdadjoke.commm/ -H "Accept: text/plain")
           echo "joke=$JOKE" >> "$GITHUB_OUTPUT"
 
   update-readme:
