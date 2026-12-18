@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-What’s the difference between an African elephant and an Indian elephant? About 5000 miles.
+"Why do seagulls fly over the ocean?" "Because if they flew over the bay, we'd call them bagels."
 <!-- JOKE:END -->
