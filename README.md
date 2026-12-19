@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-"Why do seagulls fly over the ocean?" "Because if they flew over the bay, we'd call them bagels."
+What did the doctor say to the gingerbread man who broke his leg? Try icing it.
 <!-- JOKE:END -->
