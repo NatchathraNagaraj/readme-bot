@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-what do you call a dog that can do magic tricks? a labracadabrador
+I had a pair of racing snails. I removed their shells to make them more aerodynamic, but they became sluggish.
 <!-- JOKE:END -->
