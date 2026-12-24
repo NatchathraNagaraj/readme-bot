@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-If you want a job in the moisturizer industry, the best advice I can give is to apply daily.
+Someone asked me, what's the ninth letter of the alphabet? It was a complete guess, but I was right.
 <!-- JOKE:END -->
