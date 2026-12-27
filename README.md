@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-Doctor you've got to help me, I'm addicted to Twitter. Doctor: I don't follow you.
+Yesterday, I accidentally swallowed some food coloring. The doctor says I’m okay, but I feel like I’ve dyed a little inside.
 <!-- JOKE:END -->
