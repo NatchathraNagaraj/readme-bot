@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-Why did Dracula lie in the wrong coffin? He made a grave mistake.
+Did you hear the one about the giant pickle?  He was kind of a big dill.
 <!-- JOKE:END -->
