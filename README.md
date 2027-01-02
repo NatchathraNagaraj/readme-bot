@@ -2,5 +2,5 @@
 
 ## Joke of the day
 <!-- JOKE:START -->
-Why do valley girls hang out in odd numbered groups? Because they can't even.
+Why didn’t the skeleton cross the road? Because he had no guts.
 <!-- JOKE:END -->
